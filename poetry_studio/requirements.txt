@@ -1,0 +1,6 @@
+numpy
+Pillow
+imageio-ffmpeg
+playwright
+faster-whisper
+PyYAML

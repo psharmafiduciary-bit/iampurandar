@@ -1,0 +1,16 @@
+/*/
+!/.github/
+/abritti_pipeline/
+!/abritti_pipeline/
+/poetry_studio/
+!/poetry_studio/
+poetry_studio/library/
+poetry_studio/assets/end_cards_before_circle_redesign/
+poetry_studio/assets/purandar_profile.jpg
+poetry_studio/assets/*.wav
+!poetry_studio/assets/end_card_tune.wav
+poetry_studio/assets/*.mp3
+!poetry_studio/assets/nastelbom-cinematic-soundtrack-501710.mp3
+**/__pycache__/
+*.py[cod]
+.venv/

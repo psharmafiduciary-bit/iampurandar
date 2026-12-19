@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 380">
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f3d48b"/>
+      <stop offset="0.55" stop-color="#d4aa5d"/>
+      <stop offset="1" stop-color="#a98143"/>
+    </linearGradient>
+  </defs>
+  <g fill="none" stroke="url(#gold)" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M91 240c61 9 97 0 139-34 40-32 75-43 105-18 25 21 9 51-16 51-17 0-26-14-19-26" stroke-width="8"/>
+    <path d="M141 192 245 88l54 54-105 99-66 26z" fill="url(#gold)" stroke-width="5"/>
+    <path d="m155 205 48 36-75 31z" fill="url(#gold)" stroke-width="4"/>
+    <path d="m220 112 52 51M210 122l51 51" stroke="#17343e" stroke-width="8"/>
+    <circle cx="177" cy="219" r="8" fill="#17343e" stroke="none"/>
+  </g>
+  <text x="200" y="344" text-anchor="middle" fill="url(#gold)" stroke="#17343e" stroke-width="4" paint-order="stroke" font-family="Nirmala UI, sans-serif" font-size="83" font-weight="700">পুরন্দর</text>
+</svg>

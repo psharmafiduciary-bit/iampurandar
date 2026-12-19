@@ -1,0 +1,194 @@
+{
+  "version": 1,
+  "brand": "Purandar / পুরন্দর",
+  "author_bengali": "পুরন্দর",
+  "social": {
+    "display_name": "Purandar / পুরন্দর",
+    "handle": "@iamthepurandar",
+    "accounts": {
+      "instagram": {
+        "display_name": "Purandar / পুরন্দর",
+        "id": "iamthepurandar"
+      },
+      "youtube": {
+        "display_name": "Purandar / পুরন্দর",
+        "id": "iamthepurandar"
+      },
+      "facebook": {
+        "display_name": "Purandar / পুরন্দর"
+      }
+    }
+  },
+  "speed": 0.8,
+  "font": {
+    "family": "Noto Serif Bengali",
+    "file": "assets/NotoSerifBengali.ttf",
+    "license": "assets/NotoSerifBengali-OFL.txt"
+  },
+  "watermark": "assets/purandar_watermark.svg",
+  "thumbnail": {
+    "reference": "assets/thumbnail_reference.jpg",
+    "width": 1280,
+    "height": 720,
+    "max_bytes": 2000000,
+    "rule": "Reuse the brand, Bengali serif typography, and readable composition; create a new poem-specific title, truthful hook, and relevant imagery. Never reuse the previous poem's title or scenes."
+  },
+  "audio": {
+    "voice_lufs": -18,
+    "true_peak_db": -1.5,
+    "music_gain": 4.0,
+    "music_note": "Gain 4.0 applies only to the reference's low-level original music generator. For other licensed music, normalize to about -28 LUFS instead of blindly using this gain.",
+    "music_lufs": -28,
+    "pitch_preserving": true,
+    "autotune": false,
+    "sample_rate": 48000,
+    "bitrate": "160k"
+  },
+  "video": {
+    "fps": 24,
+    "codec": "libx264",
+    "pixel_format": "yuv420p",
+    "crf": 20,
+    "preset": "medium",
+    "faststart": true
+  },
+  "closing": {
+    "text": "ধন্যবাদ....\nআমি পুরন্দর",
+    "end_card_tune": "assets/end_card_tune.wav",
+    "end_card_tune_source": "assets/nastelbom-cinematic-soundtrack-501710.mp3",
+    "end_card_tune_source_start_seconds": 44.5,
+    "end_card_tune_duration_seconds": 6.0,
+    "end_card_tune_lufs": -22,
+    "signature_fonts": {
+      "english": {
+        "family": "Dancing Script",
+        "file": "assets/DancingScript-wght.ttf",
+        "license": "assets/DancingScript-OFL.txt"
+      },
+      "bengali": {
+        "family": "Galada",
+        "file": "assets/Galada-Regular.ttf",
+        "license": "assets/Galada-OFL.txt"
+      }
+    },
+    "social_cta": {
+      "audio": "instrumental_music_only",
+      "youtube": "Please like, comment, and share. Subscribe to my channel, Purandar, on YouTube. Share it with your friends and family for more beautiful poems and stories. Your support means a lot to me. Thank you.",
+      "instagram_facebook": "Please like, comment, and share. Follow my channel, Purandar, on Instagram and Facebook. Share it with your friends and family for more beautiful poems and stories. Your support means a lot to me. Thank you.",
+      "accounts": [
+        "instagram",
+        "youtube",
+        "facebook"
+      ],
+      "image": "assets/purandar_profile_circle_source.jpg",
+      "photo_layout": "Use the supplied edited portrait cropped inside a gold-rimmed circle at one side, with uncluttered CTA and social accounts beside or below it.",
+      "rule": "Keep the social CTA and all three social accounts as readable text on the common end card. Do not speak or synthesize this CTA; play the shared instrumental end-card tune instead."
+    },
+    "rule": "Show the separate Bengali thank-you slide only when the recording contains the matching spoken outro. Do not invent that speech or reuse outro timestamps from another poem. The social CTA slide is the final video segment."
+  },
+  "metadata": {
+    "default_video_hashtags": [
+      "#Shorts",
+      "#YouTubeShorts",
+      "#TrendingShorts",
+      "#ViralShorts",
+      "#poetry",
+      "#poem",
+      "#poems",
+      "#spokenword",
+      "#poetrycommunity",
+      "#micropoetry",
+      "#poemoftheday",
+      "#storytelling",
+      "#story",
+      "#writersofinstagram",
+      "#writingcommunity",
+      "#words",
+      "#BengaliPoetry",
+      "#কবিতা",
+      "#গল্প",
+      "#Purandar",
+      "#পুরন্দর"
+    ],
+    "default_video_tags": [
+      "viral",
+      "trending",
+      "explore",
+      "explorepage",
+      "fyp",
+      "foryou",
+      "shorts",
+      "viralshorts",
+      "shortsfeed",
+      "trendingshorts",
+      "shortscommunity",
+      "dailyshorts",
+      "bestshorts",
+      "inspiration",
+      "motivation",
+      "personalgrowth",
+      "selfimprovement",
+      "poetry",
+      "poetrycommunity",
+      "poem",
+      "poems",
+      "poet",
+      "micropoetry",
+      "lovepoetry",
+      "poetrylovers",
+      "poetryisnotdead",
+      "spokenword",
+      "youtubepoetry",
+      "writersofinstagram",
+      "writingcommunity",
+      "quotes",
+      "quoteoftheday",
+      "storytelling",
+      "voiceover",
+      "narration",
+      "facelessyoutube",
+      "stories",
+      "feelings",
+      "thoughts",
+      "emotions",
+      "literature",
+      "BengaliPoetry",
+      "কবিতা",
+      "গল্প",
+      "Purandar",
+      "পুরন্দর"
+    ]
+  },
+  "platforms": {
+    "youtube": {
+      "width": 1280,
+      "height": 720,
+      "caption_size": 33,
+      "caption_max_chars": 44,
+      "caption_bottom": 620,
+      "end_card": "assets/youtube_end_card.png",
+      "portrait_end_card": "assets/youtube_short_end_card.png",
+      "end_card_hold_seconds": 1.5,
+      "end_card_text": "Like, comment, share, and subscribe to Purandar / পুরন্দর on YouTube."
+    },
+    "reels": {
+      "width": 1080,
+      "height": 1920,
+      "caption_size": 42,
+      "caption_max_chars": 26,
+      "caption_bottom": 1585,
+      "end_card": "assets/reels_end_card.png",
+      "end_card_hold_seconds": 1.5,
+      "end_card_text": "Like, comment, share, and follow Purandar / পুরন্দর on Instagram and Facebook.",
+      "layout": "Keep the full artwork centred over softly blurred fill; avoid cropping relevant subjects or placing captions behind platform controls."
+    }
+  },
+  "quality": {
+    "duration_tolerance_seconds": 0.25,
+    "end_card_mean_pixel_error_max": 10,
+    "minimum_scene_luma_std": 4,
+    "alignment_policy": "Review line starts, stanza transitions, and spoken outro. A global transcript similarity score is not proof of synchronization. Block completion when cuts or line starts remain uncertain.",
+    "listening_review_required": true
+  },
+  "reference_poem_folder": "khali_chokhe_shopno"
+}
